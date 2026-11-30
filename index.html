@@ -105,5 +105,21 @@ a.book:hover,a.book:focus-visible{transform:translateY(-3px);border-color:#5b5bf
   </a>
 </div>
 <p class="foot">모든 권의 마지막 장면에 🏠 생활 습관 한 줄이 함께 나와요.<br>폰에서는 카톡 미리보기 대신 크롬이나 사파리로 열면 가장 잘 보여요. 🔊 읽어 주기를 누르면 소리로 읽어 줘요.</p>
+<!-- playground-home v1 -->
+<script>
+(function () {
+  var app = window.navigator.standalone === true ||
+    (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+  if (!app) return;
+  var a = document.createElement('a');
+  a.href = 'https://dung2me.github.io/playground/';
+  a.textContent = '🏝️ 놀이터로';
+  a.setAttribute('aria-label', '놀이터 고르기로 돌아가기');
+  a.style.cssText = 'display:inline-block;align-self:flex-start;margin:0 0 14px;padding:8px 18px;' +
+    'border-radius:999px;background:#fff;color:#23324a;text-decoration:none;font-size:18px;' +
+    'box-shadow:0 4px 0 rgba(0,0,0,.1)';
+  document.body.insertBefore(a, document.body.firstChild);
+})();
+</script>
 </body>
 </html>
